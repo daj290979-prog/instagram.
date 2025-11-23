@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión • Instagram</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fafafa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 10px;
+        }
+
+        .container {
+            display: flex;
+            max-width: 935px;
+            width: 100%;
+            background-color: #fff;
+            border: 1px solid #dbdbdb;
+            border-radius: 3px;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+
+        .phone-mockup {
+            display: none;
+            background-image: url('https://i.imgur.com/L56y1G7.png');
+            background-size: cover;
+            background-position: center;
+            flex: 1;
+            min-height: 618px;
+            position: relative;
+        }
+
+        .form-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            max-width: 350px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            margin-bottom: 20px;
+            font-family: 'Billabong', cursive;
+            font-size: 51px;
+            font-weight: normal;
+            color: #262626;
+        }
+
+        .login-form {
+            width: 100%;
+            margin-bottom: 10px;
+        }
+
+        .form-group {
+            margin-bottom: 6px;
+            position: relative;
+        }
+
+        .form-input {
+            width: 100%;
+            height: 38px;
+            padding: 9px 0 7px 8px;
+            border: 1px solid #dbdbdb;
+            border-radius: 3px;
+            background-color: #fafafa;
+            font-size: 12px;
+            outline: none;
+            transition: all 0.2s ease;
+        }
+
+        .form-input:focus {
+            border-color: #a0a0a0;
+            background-color: #fff;
+        }
+
+        .login-button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 8px;
+            background-color: #0095f6;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            transition: opacity 0.2s ease;
+        }
+
+        .login-button:hover {
+            opacity: 0.8;
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            margin: 15px 0;
+            width: 100%;
+        }
+
+        .divider-line {
+            flex-grow: 1;
+            height: 1px;
+            background-color: #dbdbdb;
+        }
+
+        .divider-text {
+            margin: 0 15px;
+            color: #737373;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .facebook-login {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+            color: #385185;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .facebook-icon {
+            margin-right: 8px;
+            font-size: 16px;
+        }
+
+        .forgot-password {
+            color: #00376b;
+            font-size: 12px;
+            text-align: center;
+            margin-bottom: 15px;
+            cursor: pointer;
+        }
+
+        .signup-prompt {
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #dbdbdb;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .signup-text {
+            color: #262626;
+            font-size: 14px;
+        }
+
+        .signup-link {
+            color: #0095f6;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .app-download {
+            text-align: center;
+            margin-top: 20px;
+            width: 100%;
+        }
+
+        .app-text {
+            color: #262626;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .app-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .app-button {
+            display: inline-block;
+            height: 40px;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .app-button img {
+            height: 100%;
+            display: block;
+        }
+
+        @media (min-width: 736px) {
+            .phone-mockup {
+                display: block;
+            }
+        }
+
+        @media (max-width: 735px) {
+            .container {
+                border: none;
+                background-color: transparent;
+            }
+            
+            .form-container {
+                border: 1px solid #dbdbdb;
+                border-radius: 3px;
+                background-color: #fff;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="phone-mockup"></div>
+        
+        <div class="form-container">
+            <div class="logo">Instagram</div>
+            
+            <form class="login-form" id="loginForm">
+                <div class="form-group">
+                    <input type="text" class="form-input" placeholder="Número de teléfono, usuario o correo electrónico" required>
+                </div>
+                
+                <div class="form-group">
+                    <input type="password" class="form-input" placeholder="Contraseña" required>
+                </div>
+                
+                <button type="submit" class="login-button">Iniciar sesión</button>
+            </form>
+            
+            <div class="divider">
+                <div class="divider-line"></div>
+                <div class="divider-text">O</div>
+                <div class="divider-line"></div>
+            </div>
+            
+            <div class="facebook-login">
+                <span class="facebook-icon">ⓘ</span>
+                <span>Iniciar sesión con Facebook</span>
+            </div>
+            
+            <div class="forgot-password">¿Olvidaste la contraseña?</div>
+            
+            <div class="signup-prompt">
+                <span class="signup-text">¿No tienes una cuenta? </span>
+                <a href="#" class="signup-link">Regístrate</a>
+            </div>
+            
+            <div class="app-download">
+                <div class="app-text">Descarga la aplicación.</div>
+                <div class="app-buttons">
+                    <div class="app-button">
+                        <img src="https://i.imgur.com/6U9x1M9.png" alt="Descargar en Google Play">
+                    </div>
+                    <div class="app-button">
+                        <img src="https://i.imgur.com/1kQ5rUf.png" alt="Descargar en la App Store">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Obtener los valores del formulario
+            const username = document.querySelector('input[type="text"]').value;
+            const password = document.querySelector('input[type="password"]').value;
+            
+            // Aquí iría la lógica para procesar el inicio de sesión
+            // Por ejemplo, enviar los datos a un servidor para autenticación
+            
+            console.log('Intentando iniciar sesión con:', { username, password });
+            
+            // Simulación de respuesta del servidor
+            alert('Esta es una simulación de página de inicio de sesión. En una aplicación real, estos datos se enviarían a un servidor para autenticación.');
+        });
+    </script>
+</body>
+</html>
